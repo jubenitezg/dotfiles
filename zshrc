@@ -138,6 +138,7 @@ export EDITOR=nvim
 # ============================ gh =======================================
 
 export PATH="/opt/homebrew/opt/llvm/bin:$PATH"
+export PATH="${HOME}/.local/bin:$PATH"
 
 [ -f "/Users/jbenitezg/.ghcup/env" ] && . "/Users/jbenitezg/.ghcup/env" # ghcup-env
 
